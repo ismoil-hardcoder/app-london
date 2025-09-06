@@ -1,0 +1,97 @@
+.family {
+  font-family: Open Sans;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: 3%;
+  text-transform: capitalize;
+  color: #bb2339;
+  max-width: 550px;
+}
+
+.menu .family {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.menues-btn {
+  padding: 10px 30px;
+  border-radius: 100px;
+  border: none;
+  border: 3px solid #bb2339;
+  background-color: white;
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 5%;
+  text-transform: capitalize;
+}
+
+.menu-parent {
+  display: flex;
+  gap: 10px;
+}
+
+.container-is {
+  padding-left: 310px px;
+  justify-content: center;
+}
+
+.menu-section {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.menu-childs :hover {
+  color: white;
+  background-color: #bb2339;
+  border: 2px solid rgb(189, 145, 145);
+}
+
+.menu-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+.family {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.plus {
+  max-width: 270px;
+}
+
+.card {
+  align-items: center;
+  gap: 20;
+}
+
+.card {
+  background-color: #ffffff;
+}
+
+.card-items {
+  padding: 20px 20px 40px 20px;
+  border: 4px solid #0000001a;
+}
+
+.number1 {
+  padding: 20px 20px 40px 20px;
+}
+
+@media (max-width: 1500px) {
+  .menu-parent {
+    flex-wrap: wrap;
+  }
+  .family {
+    flex-wrap: wrap;
+    text-align: center;
+  }
+}

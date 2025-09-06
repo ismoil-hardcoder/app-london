@@ -1,0 +1,155 @@
+.new {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  max-width: 62px;
+}
+
+.updates {
+  font-family: Open Sans;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 130%;
+  letter-spacing: 3%;
+  text-transform: capitalize;
+  max-width: 388px;
+  color: #bb2339;
+}
+
+.news-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.steak {
+  max-width: 410px;
+  max-height: 352px;
+}
+
+.lorem {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  max-width: 361px;
+  color: #aaaaaa;
+}
+
+.tips {
+  font-family: Open Sans;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  max-width: 331px;
+}
+
+.read {
+  font-family: Cera Round Pro;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 4%;
+  max-width: 86px;
+  color: #bb2339;
+}
+
+.parent3 {
+  display: flex;
+  gap: 35px;
+}
+.lorem {
+  margin-bottom: 20px;
+}
+
+.tips {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.read {
+  padding-bottom: 30px;
+}
+
+.child3 {
+  border: 1px solid #2424241a;
+  border-radius: 14px;
+}
+
+.hero-section {
+  background-image: url("./images/img/restaurant.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100vh;
+}
+
+.updates {
+  margin-bottom: 60px;
+}
+
+.btn2 {
+  margin-top: 50px;
+  margin-bottom: 120px;
+}
+
+.img-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-section {
+  background-image: url("../images/img/retaurant\ img.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 100px;
+}
+
+@media (max-width: 1255px) {
+  .parent3 {
+    flex-wrap: wrap;
+  }
+  .updates {
+    text-align: center;
+  }
+  .happy {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 60vh;
+  }
+}
+
+@media (max-width: 800px) {
+  .hero-section {
+    max-width: 800px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 70vh; /* mobil uchun balandlikni biroz kichraytirish */
+  }
+}
+
+@media (max-width: 1208px) {
+  .news-section {
+    padding-left: 15px;
+  }
+}
